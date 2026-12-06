@@ -9,6 +9,7 @@
     * :memo: It includes _Malaga datasets_ and some of classic datasets published in [Radish](http://radish.sourceforge.net/).
   * [IJRR Data Papers](http://journals.sagepub.com/topic/collections/ijr-3-datapapers/ijr), IJRR
   * [Awesome SLAM Datasets](https://github.com/youngguncho/awesome-slam-datasets), Younggun Cho :+1:
+* [SpecStream Data Catalog](https://specstream.ai/data) : 13.8M+ structured CSV datasets covering global companies, patent innovators, US nonprofits, and research institutions with source URLs.
 * **Computer Vision**
   * [CVonline Image Databases](http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm), CVonline
   * [Computer Vision Datasets on the Web](http://www.cvpapers.com/datasets.html), CVPapers :+1:
